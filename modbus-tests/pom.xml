@@ -18,8 +18,8 @@
     <maven.compiler.source>17</maven.compiler.source>
     <maven.compiler.target>17</maven.compiler.target>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <!-- Matches the tcnative version used by Netty 4.1.141.Final. The netty-4.2 profile overrides it. -->
-    <tcnative.version>2.0.85.Final</tcnative.version>
+    <!-- Matches the tcnative version used by Netty 4.1.142.Final. The netty-4.2 profile overrides it. -->
+    <tcnative.version>2.0.86.Final</tcnative.version>
   </properties>
 
   <dependencies>
@@ -69,7 +69,7 @@
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-surefire-plugin</artifactId>
-        <version>3.6.1</version>
+        <version>3.7.0</version>
         <executions>
           <execution>
             <id>default-test</id>
@@ -150,15 +150,15 @@
       -->
       <id>netty-4.2</id>
       <properties>
-        <!-- Matches the tcnative version used by Netty 4.2.21.Final. -->
-        <tcnative.version>2.0.85.Final</tcnative.version>
+        <!-- Matches the tcnative version used by Netty 4.2.22.Final. -->
+        <tcnative.version>2.0.86.Final</tcnative.version>
       </properties>
       <dependencyManagement>
         <dependencies>
           <dependency>
             <groupId>io.netty</groupId>
             <artifactId>netty-bom</artifactId>
-            <version>4.2.21.Final</version>
+            <version>4.2.22.Final</version>
             <type>pom</type>
             <scope>import</scope>
           </dependency>
